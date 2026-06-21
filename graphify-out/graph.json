@@ -1,0 +1,628 @@
+{
+  "nodes": [
+    {
+      "id": "BRAINSTORMING_IDEAS",
+      "label": "Brainstorming Ideas",
+      "type": "document",
+      "path": "/home/spartan/Documents/AfricaVoices/BRAINSTORMING_IDEAS.md",
+      "source_location": "/home/spartan/Documents/AfricaVoices/BRAINSTORMING_IDEAS.md",
+      "sections": 10,
+      "code_blocks": 1,
+      "words": 1090
+    },
+    {
+      "id": "COMPETITION_RESEARCH",
+      "label": "Competition Research",
+      "type": "document",
+      "path": "/home/spartan/Documents/AfricaVoices/COMPETITION_RESEARCH.md",
+      "source_location": "/home/spartan/Documents/AfricaVoices/COMPETITION_RESEARCH.md",
+      "sections": 19,
+      "code_blocks": 1,
+      "words": 1242
+    },
+    {
+      "id": "CONNECTIONS",
+      "label": "Connections",
+      "type": "document",
+      "path": "/home/spartan/Documents/AfricaVoices/CONNECTIONS.md",
+      "source_location": "/home/spartan/Documents/AfricaVoices/CONNECTIONS.md",
+      "sections": 21,
+      "code_blocks": 10,
+      "words": 2595
+    },
+    {
+      "id": "FIRST_MEETING_GUIDE",
+      "label": "First Meeting Guide",
+      "type": "document",
+      "path": "/home/spartan/Documents/AfricaVoices/FIRST_MEETING_GUIDE.md",
+      "source_location": "/home/spartan/Documents/AfricaVoices/FIRST_MEETING_GUIDE.md",
+      "sections": 36,
+      "code_blocks": 6,
+      "words": 1997
+    },
+    {
+      "id": "KANBAN_TICKETS",
+      "label": "Kanban Tickets",
+      "type": "document",
+      "path": "/home/spartan/Documents/AfricaVoices/KANBAN_TICKETS.md",
+      "source_location": "/home/spartan/Documents/AfricaVoices/KANBAN_TICKETS.md",
+      "sections": 38,
+      "code_blocks": 38,
+      "words": 3748
+    },
+    {
+      "id": "PLAN",
+      "label": "Plan",
+      "type": "document",
+      "path": "/home/spartan/Documents/AfricaVoices/PLAN.md",
+      "source_location": "/home/spartan/Documents/AfricaVoices/PLAN.md",
+      "sections": 15,
+      "code_blocks": 13,
+      "words": 2739
+    },
+    {
+      "id": "STRATEGY_PRE_FINETUNED_BASE",
+      "label": "Strategy Pre Finetuned Base",
+      "type": "document",
+      "path": "/home/spartan/Documents/AfricaVoices/STRATEGY_PRE_FINETUNED_BASE.md",
+      "source_location": "/home/spartan/Documents/AfricaVoices/STRATEGY_PRE_FINETUNED_BASE.md",
+      "sections": 35,
+      "code_blocks": 7,
+      "words": 1262
+    },
+    {
+      "id": "TECHNICAL_QUICKSTART",
+      "label": "Technical Quickstart",
+      "type": "document",
+      "path": "/home/spartan/Documents/AfricaVoices/TECHNICAL_QUICKSTART.md",
+      "source_location": "/home/spartan/Documents/AfricaVoices/TECHNICAL_QUICKSTART.md",
+      "sections": 30,
+      "code_blocks": 9,
+      "words": 827
+    },
+    {
+      "id": "TONY_KIPKEMBOI_ANALYSIS",
+      "label": "Tony Kipkemboi Analysis",
+      "type": "document",
+      "path": "/home/spartan/Documents/AfricaVoices/TONY_KIPKEMBOI_ANALYSIS.md",
+      "source_location": "/home/spartan/Documents/AfricaVoices/TONY_KIPKEMBOI_ANALYSIS.md",
+      "sections": 40,
+      "code_blocks": 13,
+      "words": 1832
+    },
+    {
+      "id": "WINNING_TEAM_PLAN",
+      "label": "Winning Team Plan",
+      "type": "document",
+      "path": "/home/spartan/Documents/AfricaVoices/WINNING_TEAM_PLAN.md",
+      "source_location": "/home/spartan/Documents/AfricaVoices/WINNING_TEAM_PLAN.md",
+      "sections": 30,
+      "code_blocks": 5,
+      "words": 2306
+    },
+    {
+      "id": "Kalenjin",
+      "label": "Kalenjin",
+      "type": "concept",
+      "source_location": "cross-document"
+    },
+    {
+      "id": "LoRA",
+      "label": "LoRA",
+      "type": "concept",
+      "source_location": "cross-document"
+    },
+    {
+      "id": "Whisper-small",
+      "label": "Whisper-small",
+      "type": "concept",
+      "source_location": "cross-document"
+    },
+    {
+      "id": "Whisper-medium",
+      "label": "Whisper-medium",
+      "type": "concept",
+      "source_location": "cross-document"
+    },
+    {
+      "id": "CTranslate2",
+      "label": "CTranslate2",
+      "type": "concept",
+      "source_location": "cross-document"
+    },
+    {
+      "id": "WER",
+      "label": "WER",
+      "type": "concept",
+      "source_location": "cross-document"
+    },
+    {
+      "id": "RTF",
+      "label": "RTF",
+      "type": "concept",
+      "source_location": "cross-document"
+    },
+    {
+      "id": "PEFT",
+      "label": "PEFT",
+      "type": "concept",
+      "source_location": "cross-document"
+    },
+    {
+      "id": "Swahili",
+      "label": "Swahili",
+      "type": "concept",
+      "source_location": "cross-document"
+    },
+    {
+      "id": "Edge_Deployment",
+      "label": "Edge Deployment",
+      "type": "concept",
+      "source_location": "cross-document"
+    },
+    {
+      "id": "Data_Augmentation",
+      "label": "Data Augmentation",
+      "type": "concept",
+      "source_location": "cross-document"
+    },
+    {
+      "id": "Curriculum_Learning",
+      "label": "Curriculum Learning",
+      "type": "concept",
+      "source_location": "cross-document"
+    },
+    {
+      "id": "Claude_AI",
+      "label": "Claude AI",
+      "type": "concept",
+      "source_location": "cross-document"
+    },
+    {
+      "id": "Team_Structure",
+      "label": "Team Structure",
+      "type": "concept",
+      "source_location": "cross-document"
+    },
+    {
+      "id": "Kaggle",
+      "label": "Kaggle",
+      "type": "concept",
+      "source_location": "cross-document"
+    }
+  ],
+  "edges": [
+    {
+      "source": "FIRST_MEETING_GUIDE",
+      "target": "PLAN",
+      "type": "REFERENCES",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "BRAINSTORMING_IDEAS",
+      "type": "REFERENCES",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "COMPETITION_RESEARCH",
+      "type": "REFERENCES",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "CONNECTIONS",
+      "type": "REFERENCES",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "FIRST_MEETING_GUIDE",
+      "type": "REFERENCES",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "KANBAN_TICKETS",
+      "type": "REFERENCES",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "STRATEGY_PRE_FINETUNED_BASE",
+      "type": "REFERENCES",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "TONY_KIPKEMBOI_ANALYSIS",
+      "type": "REFERENCES",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "WINNING_TEAM_PLAN",
+      "type": "REFERENCES",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "STRATEGY_PRE_FINETUNED_BASE",
+      "target": "PLAN",
+      "type": "REFERENCES",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "WINNING_TEAM_PLAN",
+      "target": "PLAN",
+      "type": "REFERENCES",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "TONY_KIPKEMBOI_ANALYSIS",
+      "target": "Kalenjin",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "COMPETITION_RESEARCH",
+      "target": "Kalenjin",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "BRAINSTORMING_IDEAS",
+      "target": "Kalenjin",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "WINNING_TEAM_PLAN",
+      "target": "Kalenjin",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "Kalenjin",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "TONY_KIPKEMBOI_ANALYSIS",
+      "target": "LoRA",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "BRAINSTORMING_IDEAS",
+      "target": "LoRA",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "WINNING_TEAM_PLAN",
+      "target": "LoRA",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "LoRA",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "TECHNICAL_QUICKSTART",
+      "target": "LoRA",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "COMPETITION_RESEARCH",
+      "target": "Whisper-small",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "TONY_KIPKEMBOI_ANALYSIS",
+      "target": "Whisper-small",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "STRATEGY_PRE_FINETUNED_BASE",
+      "target": "Whisper-small",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "Whisper-small",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "TECHNICAL_QUICKSTART",
+      "target": "Whisper-small",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "BRAINSTORMING_IDEAS",
+      "target": "Whisper-medium",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "WINNING_TEAM_PLAN",
+      "target": "Whisper-medium",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "Whisper-medium",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "COMPETITION_RESEARCH",
+      "target": "CTranslate2",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "TONY_KIPKEMBOI_ANALYSIS",
+      "target": "CTranslate2",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "CTranslate2",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "TECHNICAL_QUICKSTART",
+      "target": "CTranslate2",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "COMPETITION_RESEARCH",
+      "target": "WER",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "TONY_KIPKEMBOI_ANALYSIS",
+      "target": "WER",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "WER",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "TECHNICAL_QUICKSTART",
+      "target": "WER",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "COMPETITION_RESEARCH",
+      "target": "RTF",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "BRAINSTORMING_IDEAS",
+      "target": "RTF",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "RTF",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "TECHNICAL_QUICKSTART",
+      "target": "RTF",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "WINNING_TEAM_PLAN",
+      "target": "RTF",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "TONY_KIPKEMBOI_ANALYSIS",
+      "target": "PEFT",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "BRAINSTORMING_IDEAS",
+      "target": "PEFT",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "PEFT",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "COMPETITION_RESEARCH",
+      "target": "Swahili",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "STRATEGY_PRE_FINETUNED_BASE",
+      "target": "Swahili",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "Swahili",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "KANBAN_TICKETS",
+      "target": "Swahili",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "COMPETITION_RESEARCH",
+      "target": "Edge_Deployment",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "BRAINSTORMING_IDEAS",
+      "target": "Edge_Deployment",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "Edge_Deployment",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "TECHNICAL_QUICKSTART",
+      "target": "Edge_Deployment",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "WINNING_TEAM_PLAN",
+      "target": "Edge_Deployment",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "BRAINSTORMING_IDEAS",
+      "target": "Data_Augmentation",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "Data_Augmentation",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "TECHNICAL_QUICKSTART",
+      "target": "Data_Augmentation",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "BRAINSTORMING_IDEAS",
+      "target": "Curriculum_Learning",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "WINNING_TEAM_PLAN",
+      "target": "Curriculum_Learning",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "Curriculum_Learning",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "WINNING_TEAM_PLAN",
+      "target": "Claude_AI",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "CONNECTIONS",
+      "target": "Claude_AI",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "KANBAN_TICKETS",
+      "target": "Claude_AI",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "WINNING_TEAM_PLAN",
+      "target": "Team_Structure",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "CONNECTIONS",
+      "target": "Team_Structure",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "FIRST_MEETING_GUIDE",
+      "target": "Team_Structure",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "KANBAN_TICKETS",
+      "target": "Team_Structure",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "COMPETITION_RESEARCH",
+      "target": "Kaggle",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "TECHNICAL_QUICKSTART",
+      "target": "Kaggle",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "WINNING_TEAM_PLAN",
+      "target": "Kaggle",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "PLAN",
+      "target": "Kaggle",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "KANBAN_TICKETS",
+      "target": "Kaggle",
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED"
+    }
+  ]
+}

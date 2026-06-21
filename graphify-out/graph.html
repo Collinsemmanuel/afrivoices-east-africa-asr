@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>AfriVoices Knowledge Graph</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Inter, system-ui, sans-serif; background: #0d1117; color: #c9d1d9; padding: 20px; }
+h1 { color: #58a6ff; margin-bottom: 20px; }
+.graph { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 30px; }
+.node { 
+    border: 1px solid #30363d; border-radius: 8px; padding: 12px 16px; 
+    min-width: 180px; background: #161b22;
+}
+.node.doc { border-left: 3px solid #58a6ff; }
+.node.concept { border-left: 3px solid #3fb950; }
+.node h3 { font-size: 14px; margin-bottom: 4px; }
+.node .type { font-size: 11px; color: #8b949e; }
+.node .conns { font-size: 11px; color: #58a6ff; margin-top: 6px; }
+.edge-list { margin-top: 10px; font-size: 12px; }
+.edge-item { padding: 2px 0; color: #8b949e; }
+.edge-item .arrow { color: #58a6ff; }
+.gods { margin-bottom: 30px; }
+.god-card { 
+    display: inline-block; border: 1px solid #d29922; border-radius: 8px; 
+    padding: 8px 12px; margin: 4px; background: #161b22;
+}
+.god-card .name { color: #d29922; font-weight: 600; }
+.god-card .count { font-size: 12px; color: #8b949e; }
+</style>
+</head>
+<body>
+<h1>🌍 AfriVoices ASR — Knowledge Graph</h1>
+
+<div class="gods">
+<h3 style="color:#d29922;margin-bottom:8px">⭐ God Nodes (Most Connected)</h3>
+<div class="god-card"><span class="name">PLAN</span> <span class="count">24↗</span></div>
+<div class="god-card"><span class="name">WINNING_TEAM_PLAN</span> <span class="count">11↗</span></div>
+<div class="god-card"><span class="name">BRAINSTORMING_IDEAS</span> <span class="count">9↗</span></div>
+<div class="god-card"><span class="name">COMPETITION_RESEARCH</span> <span class="count">9↗</span></div>
+<div class="god-card"><span class="name">TECHNICAL_QUICKSTART</span> <span class="count">8↗</span></div>
+</div>
+<h3 style="color:#58a6ff;margin-bottom:12px">Documents</h3>
+<div class="graph">
+<div class="node doc"><h3>Brainstorming Ideas</h3><div class="type">1090 words · 10 sections</div><div class="conns">9 connections</div></div>
+<div class="node doc"><h3>Competition Research</h3><div class="type">1242 words · 19 sections</div><div class="conns">9 connections</div></div>
+<div class="node doc"><h3>Connections</h3><div class="type">2595 words · 21 sections</div><div class="conns">3 connections</div></div>
+<div class="node doc"><h3>First Meeting Guide</h3><div class="type">1997 words · 36 sections</div><div class="conns">3 connections</div></div>
+<div class="node doc"><h3>Kanban Tickets</h3><div class="type">3748 words · 38 sections</div><div class="conns">5 connections</div></div>
+<div class="node doc"><h3>Plan</h3><div class="type">2739 words · 15 sections</div><div class="conns">24 connections</div></div>
+<div class="node doc"><h3>Strategy Pre Finetuned Base</h3><div class="type">1262 words · 35 sections</div><div class="conns">4 connections</div></div>
+<div class="node doc"><h3>Technical Quickstart</h3><div class="type">827 words · 30 sections</div><div class="conns">8 connections</div></div>
+<div class="node doc"><h3>Tony Kipkemboi Analysis</h3><div class="type">1832 words · 40 sections</div><div class="conns">7 connections</div></div>
+<div class="node doc"><h3>Winning Team Plan</h3><div class="type">2306 words · 30 sections</div><div class="conns">11 connections</div></div>
+</div>
+<h3 style="color:#3fb950;margin-bottom:12px">Key Concepts</h3>
+<div class="graph">
+<div class="node concept"><h3>Kalenjin</h3><div class="type">cross-document concept</div><div class="conns">in 5 docs</div></div>
+<div class="node concept"><h3>LoRA</h3><div class="type">cross-document concept</div><div class="conns">in 5 docs</div></div>
+<div class="node concept"><h3>Whisper-small</h3><div class="type">cross-document concept</div><div class="conns">in 5 docs</div></div>
+<div class="node concept"><h3>Whisper-medium</h3><div class="type">cross-document concept</div><div class="conns">in 3 docs</div></div>
+<div class="node concept"><h3>CTranslate2</h3><div class="type">cross-document concept</div><div class="conns">in 4 docs</div></div>
+<div class="node concept"><h3>WER</h3><div class="type">cross-document concept</div><div class="conns">in 4 docs</div></div>
+<div class="node concept"><h3>RTF</h3><div class="type">cross-document concept</div><div class="conns">in 5 docs</div></div>
+<div class="node concept"><h3>PEFT</h3><div class="type">cross-document concept</div><div class="conns">in 3 docs</div></div>
+<div class="node concept"><h3>Swahili</h3><div class="type">cross-document concept</div><div class="conns">in 4 docs</div></div>
+<div class="node concept"><h3>Edge Deployment</h3><div class="type">cross-document concept</div><div class="conns">in 5 docs</div></div>
+<div class="node concept"><h3>Data Augmentation</h3><div class="type">cross-document concept</div><div class="conns">in 3 docs</div></div>
+<div class="node concept"><h3>Curriculum Learning</h3><div class="type">cross-document concept</div><div class="conns">in 3 docs</div></div>
+<div class="node concept"><h3>Claude AI</h3><div class="type">cross-document concept</div><div class="conns">in 3 docs</div></div>
+<div class="node concept"><h3>Team Structure</h3><div class="type">cross-document concept</div><div class="conns">in 4 docs</div></div>
+<div class="node concept"><h3>Kaggle</h3><div class="type">cross-document concept</div><div class="conns">in 5 docs</div></div>
+</div>
+</body>
+</html>

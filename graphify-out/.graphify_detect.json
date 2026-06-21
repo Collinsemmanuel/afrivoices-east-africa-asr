@@ -1,0 +1,27 @@
+{
+  "files": {
+    "code": [],
+    "document": [
+      "/home/spartan/Documents/AfricaVoices/BRAINSTORMING_IDEAS.md",
+      "/home/spartan/Documents/AfricaVoices/COMPETITION_RESEARCH.md",
+      "/home/spartan/Documents/AfricaVoices/CONNECTIONS.md",
+      "/home/spartan/Documents/AfricaVoices/FIRST_MEETING_GUIDE.md",
+      "/home/spartan/Documents/AfricaVoices/KANBAN_TICKETS.md",
+      "/home/spartan/Documents/AfricaVoices/PLAN.md",
+      "/home/spartan/Documents/AfricaVoices/STRATEGY_PRE_FINETUNED_BASE.md",
+      "/home/spartan/Documents/AfricaVoices/TECHNICAL_QUICKSTART.md",
+      "/home/spartan/Documents/AfricaVoices/TONY_KIPKEMBOI_ANALYSIS.md",
+      "/home/spartan/Documents/AfricaVoices/WINNING_TEAM_PLAN.md"
+    ],
+    "paper": [],
+    "image": [],
+    "video": []
+  },
+  "total_files": 10,
+  "total_words": 19638,
+  "needs_graph": false,
+  "warning": "Corpus is ~19,638 words - fits in a single context window. You may not need a graph.",
+  "skipped_sensitive": [],
+  "graphifyignore_patterns": 0,
+  "scan_root": "/home/spartan/Documents/AfricaVoices"
+}

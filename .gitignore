@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Models (too large)
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Data (too large)
+data/
+*.parquet
+*.wav
+*.flac
+*.mp3
+
+# Outputs
+outputs/
+*.tsv
+
+# Kaggle
+.kaggle/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep our planning docs
+!planning/
